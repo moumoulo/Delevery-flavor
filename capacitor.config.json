@@ -1,0 +1,1 @@
+{"android":{"allowMixedContent":false,"backgroundColor":"#0f172a"},"appId":"com.moumoulo.deliveryflavor","appName":"Delivery Flavor","bundledWebRuntime":false,"plugins":{"SplashScreen":{"backgroundColor":"#0f172a","launchShowDuration":1500,"showSpinner":false}},"server":{"androidScheme":"https"},"webDir":"dist"}
